@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono&family=Playfair+Display:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #171514;
+    color: #e9dfd5;
+    font-family: 'DM Mono', monospace;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 7%;
+    border-bottom: 1px solid #39312e;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.logo {
+    color: #c58b78;
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 15vh 12% 10vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.eyebrow {
+    color: #c58b78;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(60px, 12vw, 130px);
+    font-weight: 400;
+    line-height: 0.95;
+    margin: 25px 0;
+}
+
+.intro {
+    max-width: 430px;
+    line-height: 2;
+    color: #aaa09a;
+    font-size: 13px;
+}
+
+.explore {
+    margin-top: 45px;
+    color: #c58b78;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+#explore {
+    padding: 100px 12%;
+    background: #211c1a;
+}
+
+.sections {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 40px 0;
+}
+
+.sections button {
+    background: transparent;
+    border: 1px solid #55443e;
+    color: #e9dfd5;
+    padding: 25px 15px;
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sections button:hover {
+    background: #49332f;
+    border-color: #c58b78;
+}
+
+#display {
+    border-top: 1px solid #55443e;
+    padding: 30px 0;
+    min-height: 140px;
+}
+
+#display h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+#display p {
+    color: #aaa09a;
+    line-height: 2;
+}
+
+footer {
+    padding: 35px;
+    text-align: center;
+    color: #756963;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 22px 5%;
+    }
+
+    .sections {
+        grid-template-columns: 1fr;
+    }
+
+    .hero, #explore {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+}
